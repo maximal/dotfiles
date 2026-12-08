@@ -1,11 +1,10 @@
 # ~/.gitconfig
-# vi: set noexpandtab tabstop=4:
 
 ### PRIVATE SECTION ###
 [user]
 	name = maximal
-#	name = User Name
 #	email = name@example.com
+#	signingkey = ~/.ssh/id_ecdsa.pub
 #	signingkey = ~/.ssh/id_ed25519.pub
 
 [commit]
@@ -14,49 +13,6 @@
 ### PUBLIC SECTION ###
 [gpg]
 	format = ssh
-
-[core]
-	quotepath = false
-	sharedRepository = group
-
-[merge]
-	log = 32
-	renamelimit = 16384
-	renormalize = true
-
-[push]
-	default = current
-
-[log]
-	date = iso
-
-[color]
-	diff = auto
-	status = auto
-	branch = auto
-
-[alias]
-	amend = commit --amend
-	b = branch
-	ba = branch -a
-	bav = branch -av
-	bv = branch -v
-	ci = commit
-	co = checkout
-	gchanged = whatchanged remotes/origin/master..HEAD
-	gdraft = push origin HEAD:refs/drafts/master
-	greview = push origin HEAD:refs/for/master
-	last = log -1 HEAD
-	up = ! git-update
-	ru = remote update
-	st = status
-	unstage = reset HEAD
-
-[filter "sed"]
-	clean = sed -f %f.sed
-
-[filter "xsltproc"]
-	clean = xsltproc %f.xslt %f
 
 [diff "lockb"]
 	textconv = bun
